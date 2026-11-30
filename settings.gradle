@@ -1,0 +1,2 @@
+rootProject.name = "GAS App"
+include ':app'
