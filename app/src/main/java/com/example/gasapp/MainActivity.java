@@ -23,7 +23,7 @@ public class MainActivity extends AppCompatActivity {
 
         webView.setWebViewClient(new WebViewClient());
 
-        // ה-URL החדש של טופס SPEED
+        // ה-URL המעודכן של טופס SPEED
         webView.loadUrl("https://script.google.com/macros/s/AKfycbyJ2j_hoe0g7nIpcnX-rTUPnWE7nxmKwdb7aDiYvI09QMJgeAwOuCMnZWLNngA2U8nikA/exec");
     }
 
