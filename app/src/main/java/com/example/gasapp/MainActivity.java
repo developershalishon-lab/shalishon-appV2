@@ -23,8 +23,8 @@ public class MainActivity extends AppCompatActivity {
 
         webView.setWebViewClient(new WebViewClient());
 
-        // ה-URL של ה-Web App מ-GAS
-        webView.loadUrl("https://script.google.com/macros/s/AKfycbxGnEqYyiMLOArWQv5WBlkQGpGtSd9uPqAeJxxlZHUgEN0mDDrae1fWifD13lG0EklGYg/exec");
+        // ה-URL החדש של טופס SPEED
+        webView.loadUrl("https://script.google.com/macros/s/AKfycbyJ2j_hoe0g7nIpcnX-rTUPnWE7nxmKwdb7aDiYvI09QMJgeAwOuCMnZWLNngA2U8nikA/exec");
     }
 
     @Override
